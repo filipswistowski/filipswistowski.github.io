@@ -660,6 +660,58 @@
               </a>
             </div>
           </div>
+
+          <!-- Project 2 -->
+          <div
+            class="group w-full max-w-sm rounded-3xl border border-slate-200 dark:border-slate-800 bg-white/40 dark:bg-slate-900/40 overflow-hidden hover:bg-white dark:hover:bg-slate-900 hover:shadow-xl hover:shadow-indigo-500/5 dark:hover:shadow-indigo-500/2 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between">
+            <div>
+              <!-- Visual Card Header (gradient mesh/placeholder) -->
+              <div
+                class="h-48 w-full bg-gradient-to-br from-brand-emerald-500/20 to-brand-indigo-600/20 flex items-center justify-center relative overflow-hidden">
+                <div class="absolute inset-0 bg-slate-950/5 group-hover:bg-slate-950/0 transition-colors duration-300">
+                </div>
+                <!-- Abstract visual placeholder with flight icon -->
+                <svg class="w-12 h-12 text-brand-emerald-500 group-hover:scale-110 transition-transform duration-300"
+                  fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                    d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8">
+                  </path>
+                </svg>
+              </div>
+
+              <div class="p-6">
+                <!-- Tech Stack Badges -->
+                <div class="flex flex-wrap gap-2 mb-4">
+                  <span
+                    class="px-2.5 py-0.5 text-xs font-semibold rounded bg-violet-100 text-violet-800 dark:bg-violet-950/50 dark:text-violet-400">.NET 9</span>
+                  <span
+                    class="px-2.5 py-0.5 text-xs font-semibold rounded bg-emerald-100 text-emerald-800 dark:bg-emerald-950/50 dark:text-emerald-400">Vue 3</span>
+                  <span
+                    class="px-2.5 py-0.5 text-xs font-semibold rounded bg-sky-100 text-sky-800 dark:bg-sky-950/50 dark:text-sky-400">GCP Cloud Run</span>
+                </div>
+
+                <h3
+                  class="font-heading font-bold text-xl text-slate-800 dark:text-slate-100 group-hover:text-brand-indigo-600 dark:group-hover:text-brand-indigo-400 transition-colors">
+                  Flight Disruption Analyzer</h3>
+                <p class="text-slate-600 dark:text-slate-400 text-sm mt-3 leading-relaxed">
+                  An On-Demand, Scale-to-Zero aviation risk analysis platform built with .NET 9 and Vue 3. It orchestrates real-time weather telemetry from Open-Meteo API and live airspace flight vectors from OpenSky Network API to calculate a composite Disruption Risk Score and operational risk factor warnings.
+                </p>
+              </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="p-6 pt-0 flex items-center justify-between gap-4">
+              <a target="_blank" rel="noopener noreferrer" href="https://github.com/filipswistowski/Flight-Disruption-Analyzer"
+                class="flex-1 inline-flex items-center justify-center px-4 py-2.5 rounded-xl border border-slate-300 dark:border-slate-800 text-sm font-semibold hover:bg-slate-100 dark:hover:bg-slate-900 transition-all text-center">
+                View Code
+              </a>
+              <a target="_blank" rel="noopener noreferrer"
+                href="https://flight-analyzer-frontend-616547812644.europe-west3.run.app/"
+                class="flex-1 inline-flex items-center justify-center px-4 py-2.5 rounded-xl text-sm font-semibold text-white bg-brand-indigo-600 hover:bg-brand-indigo-700 shadow-md shadow-brand-indigo-500/10 hover:shadow-brand-indigo-500/20 transform hover:-translate-y-0.5 transition-all text-center">
+                Live Demo
+              </a>
+            </div>
+          </div>
         </div>
       </div>
     </section>
